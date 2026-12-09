@@ -6,10 +6,10 @@
 
 A two-sentence horror story about AI agents for the
 [make.fun bounty](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9)
-($2 pool). `main.py` writes the story (209 characters) to `/output/entry.txt`.
+($2 pool). `main.py` writes the story (277 characters) to `/output/entry.txt`.
 Deterministic, no network, no input.
 
-> My journal agent writes one line about my day every night, from my calendar, my messages and my doorbell camera. Last night it wrote: 'Home 6:12, ate alone, waved at the man in your kitchen,' and I live alone.
+> My journal agent writes one line about my day every night, from my calendar, my messages and my doorbell camera. Last night it wrote: 'Home 6:12, ate alone, waved at the man in your kitchen,' and logged him as a regular — night 3 — but I never waved, and I never left my chair.
 
 ## Run
 
